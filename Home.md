@@ -5,6 +5,8 @@ Admin Panel:
 2. After login they will be redirected to the home page. There they can manage the stocks, customers order and also can give solution to the customers if they have any problem or query.
 3. Admins can add any offers or discount of any product.
 4. Admins can moderate customer's online pay system and check that any customer are facing problems or not.
+
+
 Customer Panel:
 1. In customer panel, there will appear a login page. If the customer is new to the the site then he/she have to sign up with his/her email id and and phone number. after creating a virtual account the customer will be redirected to the home page.
 2. In the home page customers can browse or search any product with their recommendation.
